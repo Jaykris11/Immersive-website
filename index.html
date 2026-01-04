@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYS_21 // OMEGA_EXHIBITION</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="vignette-layer"></div>
+    <div id="rgb-shift-layer"></div>
+    <div id="cinematic-bars"></div>
+    <canvas id="warp-canvas"></canvas>
+
+    <div id="ui-layer">
+        <header class="sys-header">
+            <div class="brand">SYSTEM_21 <span class="blink">_EXHIBITION</span></div>
+            <div class="meta">
+                <span id="cam-pos">DEPTH: 0000</span>
+                <span id="interact-hint">[ CLICK + DRAG TO INSPECT ]</span>
+            </div>
+        </header>
+
+        <div class="nav-wrapper">
+            <nav class="sys-nav"></nav>
+        </div>
+        
+        <div class="velocity-track">
+            <div class="velocity-bar" id="vel-bar"></div>
+        </div>
+
+        <div id="sys-terminal" class="interactive">
+            <div class="terminal-header">
+                <span>CURATOR_LOG</span>
+                <div class="terminal-controls"><span class="dot"></span></div>
+            </div>
+            <div class="terminal-body" id="term-out"></div>
+        </div>
+    </div>
+
+    <canvas id="gl-canvas"></canvas>
+    <main id="app-mount"></main>
+    
+    <div id="transition-curtain"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
